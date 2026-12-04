@@ -37,6 +37,12 @@ fn game_loop()
                 else
                 {
                     println!("You're won! The number was: {0}", number_to_guess);
+
+                    println!("Press ENTER to close the game!");
+                    io::stdin()
+                        .read_line(&mut buff)
+                        .expect("Couldn't to read a line!");
+                    
                     break;
                 }
             },
