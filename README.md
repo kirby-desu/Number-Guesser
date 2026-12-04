@@ -2,9 +2,9 @@
 
 [![License](https://img.shields.io/badge/License-MIT-red.svg?style=flat-square&logo=github)](https://choosealicense.com/licenses/mit/)
 ![Language](https://img.shields.io/badge/Language-Rust-orange.svg?style=flat-square&logo=rust)
-![Last Commits](https://img.shields.io/github/last-commit/kirby-desu/Number-Guesser?style=flat-square&logo=github)
-![Issues](https://img.shields.io/github/issues/kirby-desu/Number-Guesser?style=flat-square&logo=github)
-![Repo size](https://img.shields.io/github/repo-size/kirby-desu/Number-Guesser?style=flat-square&logo=github)
+![Last Commits](https://img.shields.io/github/last-commit/kirby-desu/number-guesser?style=flat-square&logo=github)
+![Issues](https://img.shields.io/github/issues/kirby-desu/number-guesser?style=flat-square&logo=github)
+![Repo size](https://img.shields.io/github/repo-size/kirby-desu/number-guesser?style=flat-square&logo=github)
 
 ## About
 

@@ -1,8 +1,12 @@
 use rand::{self, RngExt};
 use std::io::{self, Write};
 
+use owo_colors::{self, OwoColorize};
+
 pub fn game_start()
 {
+    println!("{0}", "\u{00A9} Copyright 2026 WoW64 Entertainment. All rights reserved.\n".white().bold().underline());
+    println!("{0}", "Number Guesser, the game!\nYou need to guess a number from 0 to 100!\n".blue());
     game_loop();
 }
 
@@ -11,42 +15,47 @@ fn game_loop()
     let number_to_guess = rand::rng().random_range(0..=100);
     let mut buff = String::new();
 
-    loop
+    loop // Eternal loop, `break` is required here
     {
         buff.clear();
 
+        // Input //
         print!("Type Number: ");
-        io::stdout().flush().unwrap();
+        io::stdout().flush().expect("Unable to flush!");
         io::stdin()
             .read_line(&mut buff)
-            .expect("Couldn't to read a line!");
-
+            .expect("Unable to read a line!");
+        // END //
+        
         match buff.as_str().trim().parse::<i32>()
         {
             Ok(value) => {
                 if value > number_to_guess
                 {
-                    println!("Your number is too high!\n");
+                    println!("{0}", "Your number is too high!\n".red());
                     continue;
                 }
                 else if value < number_to_guess
                 {
-                    println!("Your number is too low!\n");
+                    println!("{0}", "Your number is too low!\n".red());
                     continue;
                 }
                 else
                 {
-                    println!("You're won! The number was: {0}", number_to_guess);
-
-                    println!("Press ENTER to close the game!");
+                    println!("{0}: {1}\n", "You won! The number was".green().bold(), number_to_guess.white().bold());
+                    
+                    // Pause after break //
+                    print!("{0}", "Press ENTER to exit: ".white().bold());
+                    io::stdout().flush().expect("Unable to flush!");
                     io::stdin()
                         .read_line(&mut buff)
                         .expect("Couldn't to read a line!");
-                    
+                    // End //
+
                     break;
                 }
             },
-            Err(error) => { println!("{0}!\n", error); continue; },
+            Err(_) => { println!("{0}\n", "Hey! It's not a number, isn't it?".red().bold()); continue; },
         }
     }
 }
