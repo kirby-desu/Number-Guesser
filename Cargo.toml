@@ -1,0 +1,20 @@
+[package]
+name = "number-guesser"
+version = "0.0.1"
+edition = "2024"
+authors = ["KirbyDev", "WoW64 Ent."]
+description = "A terminal-based game, you need to guess a number out of 100!"
+license = "MIT"
+
+[profile.dev]
+opt-level = 0
+debug = true
+overflow-checks = true
+
+[profile.release]
+opt-level = 3
+debug = false
+overflow-checks = false
+
+[dependencies]
+rand = "0.10.4"

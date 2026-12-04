@@ -1,0 +1,24 @@
+# Build Trash
+/target
+/debug
+
+/Build
+/build
+/builds
+
+# Archive
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# IDEs and other garbage
+/.vscode
+/.venv
+/.vs
+/.idea
+
+# Build Scripts
+*.bat
+*.sh
+*.py
