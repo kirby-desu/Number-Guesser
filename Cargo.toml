@@ -2,9 +2,9 @@
 name = "number-guesser"
 version = "0.1.0"
 edition = "2024"
-authors = ["KirbyDev", "WoW64 Ent."]
+authors = ["KirbyDev", "WoW64 Entertainment"]
 description = "A terminal-based game, you need to guess a number out of 100!"
-license = "MIT"
+license = "MIT License"
 
 [profile.dev]
 opt-level = 0
